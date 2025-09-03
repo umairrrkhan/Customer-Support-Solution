@@ -1,0 +1,20 @@
+{
+  "name": "tv-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Futuristic TV website with 3D model and animations",
+  "dependencies": {
+    "@mediapipe/camera_utils": "^0.3.1675466862",
+    "daisyui": "^5.0.54",
+    "serve": "^14.2.4",
+    "tailwindcss": "^4.1.12",
+    "three": "^0.179.1"
+  }
+}

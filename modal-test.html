@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modal Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body class="p-8">
+  <h1 class="text-2xl font-bold mb-4">Modal Test</h1>
+  
+  <button id="open-modal" class="btn btn-primary">Open Modal</button>
+  
+  <div id="test-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-2xl p-6 relative">
+      <button id="close-modal" class="btn btn-sm btn-circle absolute right-4 top-4">✕</button>
+      <h3 class="font-bold text-2xl mb-4">Test Modal</h3>
+      <p>This is a test modal to verify the functionality.</p>
+    </div>
+  </div>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const openModalBtn = document.getElementById('open-modal');
+      const closeModalBtn = document.getElementById('close-modal');
+      const modal = document.getElementById('test-modal');
+      
+      openModalBtn.addEventListener('click', function() {
+        console.log('Open modal button clicked');
+        modal.classList.remove('hidden');
+      });
+      
+      closeModalBtn.addEventListener('click', function() {
+        console.log('Close modal button clicked');
+        modal.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the aesthetic TV website */
+body {
+  font-family: 'Sen', sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  overflow-x: hidden;
+}
+
+.aesthetic-gradient {
+  background: #ffffff;
+}
+
+.tv-container {
+  perspective: 1000px;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.aesthetic-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.aesthetic-card:hover {
+  transform: translateY(-5px);
+}
+
+.aesthetic-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.text-aesthetic {
+  color: #000000;
+  font-weight: 400;
+}
+
+.senis {
+  font-family: 'Sen', sans-serif;
+  font-weight: 400;
+}
+
+.orbitron {
+  font-family: 'Sen', sans-serif;
+}
+
+/* Customer Support Icon Styles */
+.support-icon {
+  transition: all 0.3s ease;
+}
+
+.support-icon:hover {
+  transform: scale(1.1);
+  color: #000000;
+}
+
+.dropdown-content {
+  z-index: 1000;
+}
+
+/* Enhanced button styles */
+.btn-primary {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats section enhancement */
+.stats {
+  background: linear-gradient(135deg, #f0f9ff, #f0f0ff);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.stat-value {
+  font-weight: 700;
+}
+
+/* Testimonial section enhancement */
+.testimonial-card {
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* CTA section enhancement */
+.cta-section {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  border-radius: 1.5rem;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+/* Footer enhancement */
+.footer {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}

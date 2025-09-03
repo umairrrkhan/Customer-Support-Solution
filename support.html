@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support | NexTV | 22nd Century Entertainment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS and DaisyUI CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    body {
+      font-family: 'Exo 2', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
+    }
+    
+    .futuristic-gradient {
+      background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    }
+    
+    .futuristic-card {
+      background-color: #ffffff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 24px;
+    }
+    
+    .text-gradient {
+      background: linear-gradient(90deg, #000000, #333333);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    /* Header Styles */
+    .modern-header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 16px 0;
+    }
+    
+    /* Button Styles */
+    .btn {
+      padding: 10px 20px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+      border: 1px solid transparent;
+    }
+    
+    .btn-primary {
+      background-color: #000000;
+      color: #ffffff;
+    }
+    
+    .btn-primary:hover {
+      background-color: #333333;
+    }
+    
+    .btn-outline {
+      background-color: transparent;
+      color: #000000;
+      border: 1px solid #000000;
+    }
+    
+    .btn-outline:hover {
+      background-color: #f0f0f0;
+    }
+    
+    .btn-warning {
+      background-color: #f59e0b;
+      color: #ffffff;
+    }
+    
+    .btn-warning:hover {
+      background-color: #d97706;
+    }
+    
+    /* Chat Styles */
+    .chat-bubble {
+      border-radius: 18px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      max-width: 80%;
+      animation: fadeIn 0.3s ease-out;
+    }
+    
+    .user-bubble {
+      background-color: #000000;
+      color: white;
+      margin-left: auto;
+    }
+    
+    .support-bubble {
+      background-color: #f1f5f9;
+      color: #000000;
+    }
+    
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .typing-indicator {
+      display: inline-block;
+      width: 60px;
+      height: 30px;
+    }
+    
+    .typing-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #a0aec0;
+      margin-right: 5px;
+      animation: typing 1.4s infinite ease-in-out;
+    }
+    
+    .typing-dot:nth-child(1) { animation-delay: 0s; }
+    .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+    
+    @keyframes typing {
+      0%, 60%, 100% {
+        transform: translateY(0);
+      }
+      30% {
+        transform: translateY(-5px);
+      }
+    }
+    
+    .hidden {
+      display: none;
+    }
+    
+    /* Table Styles */
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    .table th, .table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    
+    .table th {
+      background-color: #f8f9fa;
+      font-weight: 600;
+    }
+    
+    /* Status Badges */
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    
+    .badge-success {
+      background-color: #dcfce7;
+      color: #16a34a;
+    }
+    
+    .badge-warning {
+      background-color: #fef3c7;
+      color: #d97706;
+    }
+    
+    /* Form Styles */
+    .form-control {
+      margin-bottom: 16px;
+    }
+    
+    .label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    
+    .input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      font-family: 'Exo 2', sans-serif;
+      font-size: 16px;
+    }
+    
+    .input:focus {
+      outline: none;
+      border-color: #000000;
+    }
+  </style>
+</head>
+<body class="min-h-screen futuristic-gradient">
+  <!-- Modern Header -->
+  <header class="modern-header">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <div class="w-10 h-10 rounded-full bg-black flex items-center justify-center">
+            <span class="text-white font-bold orbitron">NT</span>
+          </div>
+          <h1 class="text-2xl font-bold orbitron text-gradient">NEX<span class="text-black">TV</span></h1>
+        </div>
+        
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html" class="font-medium hover:text-gray-600 transition-colors">Home</a>
+          <a href="index.html#features" class="font-medium hover:text-gray-600 transition-colors">Features</a>
+          <a href="#" class="font-medium hover:text-gray-600 transition-colors">Channels</a>
+          <a href="#" class="font-medium hover:text-gray-600 transition-colors">Pricing</a>
+          <a href="support.html" class="font-medium text-gray-600 transition-colors">Support</a>
+        </nav>
+        
+        <div class="flex items-center space-x-4">
+          <button class="btn btn-sm btn-outline">Sign In</button>
+          <button class="btn btn-sm btn-primary">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Support Chat Section -->
+  <main class="container mx-auto px-4 py-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-10">
+        <h1 class="text-4xl md:text-5xl font-bold orbitron mb-4">Live <span class="text-gradient">Support</span></h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Connect with our 22nd century support team for instant assistance
+        </p>
+      </div>
+      
+      <div class="flex flex-col lg:flex-row gap-8">
+        <!-- Chat Container -->
+        <div class="lg:w-2/3">
+          <div class="futuristic-card h-[600px] flex flex-col">
+            <div class="flex items-center mb-4 pb-4 border-b border-gray-200">
+              <div class="w-3 h-3 rounded-full bg-green-500 mr-2"></div>
+              <h2 class="text-xl font-bold orbitron">Live Chat Support</h2>
+              <div class="ml-auto badge badge-success">Online</div>
+            </div>
+            
+            <!-- Chat Messages -->
+            <div id="chat-messages" class="flex-1 overflow-y-auto mb-4 space-y-4">
+              <div class="chat-bubble support-bubble">
+                <p class="font-semibold">Support Agent</p>
+                <p>Hello! Welcome to NexTV support. How can I assist you today?</p>
+                <p class="text-xs text-gray-500 mt-1">10:00 AM</p>
+              </div>
+            </div>
+            
+            <!-- Typing Indicator -->
+            <div id="typing-indicator" class="chat-bubble support-bubble hidden">
+              <p class="font-semibold">Support Agent</p>
+              <div class="typing-indicator">
+                <span class="typing-dot"></span>
+                <span class="typing-dot"></span>
+                <span class="typing-dot"></span>
+              </div>
+            </div>
+            
+            <!-- Message Input -->
+            <div class="mt-auto">
+              <div class="flex items-center">
+                <input 
+                  type="text" 
+                  id="message-input" 
+                  placeholder="Type your message here..." 
+                  class="input mr-2"
+                >
+                <button id="send-button" class="btn btn-primary orbitron">Send</button>
+              </div>
+              <div class="text-sm text-gray-500 mt-2">
+                Press Enter to send your message
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Support Options -->
+        <div class="lg:w-1/3">
+          <div class="futuristic-card mb-6">
+            <h3 class="text-2xl font-bold orbitron mb-4">Support Options</h3>
+            <ul class="space-y-4">
+              <li>
+                <div class="flex items-start">
+                  <div class="bg-gray-100 p-3 rounded-full mr-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Phone Support</h4>
+                    <p class="text-gray-600">1-800-NEX-TV-24</p>
+                    <p class="text-gray-500 text-sm">24/7 Availability</p>
+                  </div>
+                </div>
+              </li>
+              
+              <li>
+                <div class="flex items-start">
+                  <div class="bg-gray-100 p-3 rounded-full mr-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Email Support</h4>
+                    <p class="text-gray-600">support@nextv.com</p>
+                    <p class="text-gray-500 text-sm">Response within 2 hours</p>
+                  </div>
+                </div>
+              </li>
+              
+              <li>
+                <div class="flex items-start">
+                  <div class="bg-gray-100 p-3 rounded-full mr-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-bold">Business Hours</h4>
+                    <p class="text-gray-600">Mon-Fri: 9AM - 9PM</p>
+                    <p class="text-gray-600">Sat-Sun: 10AM - 6PM</p>
+                  </div>
+                </div>
+              </li>
+              
+              <li>
+                <a href="report.html" class="btn btn-warning w-full">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                  </svg>
+                  Report an Issue
+                </a>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Ticket Lookup Section -->
+          <div class="futuristic-card mb-6">
+            <h3 class="text-2xl font-bold orbitron mb-4">Check Ticket Status</h3>
+            <div class="form-control mb-4">
+              <label class="label">
+                <span class="label-text">Enter Ticket ID</span>
+              </label>
+              <div class="flex">
+                <input type="text" id="ticket-id-input" placeholder="e.g., NT-1001" class="input flex-1 mr-2" />
+                <button id="check-ticket-btn" class="btn btn-primary">Check</button>
+              </div>
+            </div>
+            
+            <!-- Recent Tickets Section -->
+            <div class="mb-6">
+              <h4 class="font-bold text-lg mb-2">Your Recent Tickets</h4>
+              <div id="recent-tickets-list" class="space-y-2">
+                <!-- Recent tickets will be populated by JavaScript -->
+                <p class="text-gray-500">No recent tickets found.</p>
+              </div>
+            </div>
+            
+            <!-- Ticket Details Table (initially hidden) -->
+            <div id="ticket-details" class="hidden">
+              <h4 class="font-bold text-lg mb-2">Ticket Details</h4>
+              <div class="overflow-x-auto">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>Field</th>
+                      <th>Value</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ticket-details-body">
+                    <!-- Rows will be populated by JavaScript -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            
+            <!-- Error Message (initially hidden) -->
+            <div id="ticket-error" class="hidden mt-4 p-4 bg-red-100 text-red-700 rounded-lg">
+              Ticket not found. Please check the ID and try again.
+            </div>
+          </div>
+          
+          <div class="futuristic-card">
+            <h3 class="text-2xl font-bold orbitron mb-4">Frequently Asked</h3>
+            <div class="space-y-4">
+              <div class="collapse collapse-arrow bg-base-200 rounded-box">
+                <input type="checkbox" /> 
+                <div class="collapse-title font-medium">
+                  How do I reset my password?
+                </div> 
+                <div class="collapse-content"> 
+                  <p>You can reset your password by clicking on the "Forgot Password" link on the sign-in page. Follow the instructions sent to your email.</p>
+                </div>
+              </div>
+              
+              <div class="collapse collapse-arrow bg-base-200 rounded-box">
+                <input type="checkbox" /> 
+                <div class="collapse-title font-medium">
+                  Why is my stream buffering?
+                </div> 
+                <div class="collapse-content"> 
+                  <p>Buffering can occur due to network issues. Try restarting your device, checking your internet connection, or reducing the stream quality in settings.</p>
+                </div>
+              </div>
+              
+              <div class="collapse collapse-arrow bg-base-200 rounded-box">
+                <input type="checkbox" /> 
+                <div class="collapse-title font-medium">
+                  How do I cancel my subscription?
+                </div> 
+                <div class="collapse-content"> 
+                  <p>You can cancel your subscription at any time in your account settings. Navigate to "Billing" and select "Cancel Subscription".</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  
+
+  <!-- Footer -->
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 py-12 mt-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center space-x-2">
+            <div class="w-8 h-8 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center">
+              <span class="text-white font-bold orbitron text-sm">NT</span>
+            </div>
+            <h2 class="text-xl font-bold orbitron text-gradient">NEX<span class="text-gray-800">TV</span></h2>
+          </div>
+          <p class="mt-2 text-gray-600 max-w-xs">
+            The future of entertainment is just a click away.
+          </p>
+        </div>
+        
+        <div class="flex space-x-6">
+          <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+          <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div class="mt-8 text-center text-gray-600 text-sm">
+        <p>© 2125 NexTV Corporation. All rights reserved. 22nd Century Entertainment Platform.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript for support system -->
+  <script src="js/support.js"></script>
+  
+  <!-- JavaScript for chat functionality and issue reporting -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const chatMessages = document.getElementById('chat-messages');
+      const messageInput = document.getElementById('message-input');
+      const sendButton = document.getElementById('send-button');
+      const typingIndicator = document.getElementById('typing-indicator');
+      
+      // Function to add a new message to the chat
+      function addMessage(text, isUser = false) {
+        const now = new Date();
+        const timeString = now.getHours() + ':' + (now.getMinutes() < 10 ? '0' : '') + now.getMinutes();
+        
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `chat-bubble ${isUser ? 'user-bubble' : 'support-bubble'}`;
+        messageDiv.innerHTML = `
+          <p class="font-semibold">${isUser ? 'You' : 'Support Agent'}</p>
+          <p>${text}</p>
+          <p class="text-xs ${isUser ? 'text-blue-100' : 'text-gray-500'} mt-1">${timeString}</p>
+        `;
+        
+        chatMessages.appendChild(messageDiv);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+      
+      // Function to simulate support agent response
+      function respondToUser(message) {
+        // Show typing indicator
+        typingIndicator.classList.remove('hidden');
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        
+        // Simulate thinking time
+        setTimeout(() => {
+          typingIndicator.classList.add('hidden');
+          
+          // Simple responses based on keywords
+          let response = "Thanks for your message. Our team will look into this and get back to you shortly.";
+          
+          if (message.toLowerCase().includes('hello') || message.toLowerCase().includes('hi')) {
+            response = "Hello there! How can I assist you with your NexTV service today?";
+          } else if (message.toLowerCase().includes('buffer') || message.toLowerCase().includes('stream')) {
+            response = "Streaming issues can be frustrating. Try restarting your device and checking your internet connection. If the problem persists, please let me know.";
+          } else if (message.toLowerCase().includes('password') || message.toLowerCase().includes('login')) {
+            response = "You can reset your password by clicking 'Forgot Password' on the login page. Check your email for instructions.";
+          } else if (message.toLowerCase().includes('channel') || message.toLowerCase().includes('content')) {
+            response = "We offer over 10,000 channels with content from all dimensions and timelines. Is there something specific you're looking for?";
+          } else if (message.toLowerCase().includes('thank')) {
+            response = "You're welcome! Is there anything else I can help you with today?";
+          } else if (message.toLowerCase().includes('report') || message.toLowerCase().includes('issue')) {
+            response = "I can help you report an issue. Please click the 'Report an Issue' button on the right side of the page to fill out the form with all the necessary details.";
+          }
+          
+          addMessage(response, false);
+        }, 2000);
+      }
+      
+      // Send message when button is clicked
+      sendButton.addEventListener('click', function() {
+        const message = messageInput.value.trim();
+        if (message) {
+          addMessage(message, true);
+          messageInput.value = '';
+          respondToUser(message);
+        }
+      });
+      
+      // Send message when Enter is pressed
+      messageInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+          sendButton.click();
+        }
+      });
+      
+      // Add a welcome message after a short delay
+      setTimeout(() => {
+        addMessage("Welcome to NexTV Live Support! How can we assist you with your 22nd century entertainment experience today?", false);
+      }, 1000);
+      
+      // Ticket lookup functionality
+      const checkTicketBtn = document.getElementById('check-ticket-btn');
+      const ticketIdInput = document.getElementById('ticket-id-input');
+      
+      function performTicketLookup() {
+        const ticketId = ticketIdInput.value.trim();
+        if (!ticketId) {
+          alert('Please enter a ticket ID');
+          return;
+        }
+        
+        // Use the global getTicketInfo function from support.js
+        const result = getTicketInfo(ticketId);
+        
+        const ticketDetailsDiv = document.getElementById('ticket-details');
+        const ticketErrorDiv = document.getElementById('ticket-error');
+        const ticketDetailsBody = document.getElementById('ticket-details-body');
+        
+        if (result.success) {
+          // Hide error, show details
+          ticketErrorDiv.classList.add('hidden');
+          ticketDetailsDiv.classList.remove('hidden');
+          
+          // Clear previous details
+          ticketDetailsBody.innerHTML = '';
+          
+          // Populate table with ticket data (simplified)
+          const ticket = result.ticket;
+          // Define the fields to display and their labels (simplified)
+          const fields = [
+            { key: 'id', label: 'Ticket ID' },
+            { key: 'timestamp', label: 'Reported On' },
+            { key: 'status', label: 'Status' },
+            { key: 'fullName', label: 'Name' },
+            { key: 'issueDescription', label: 'Issue' },
+            { key: 'issueCategory', label: 'Category' },
+            // Add a placeholder for technician contact
+            { key: 'technician', label: 'Technician Contact', value: '+91 98765 43210' }
+          ];
+          
+          fields.forEach(field => {
+            // Use provided value for technician, otherwise use ticket data
+            const fieldValue = field.value !== undefined ? field.value : ticket[field.key];
+            
+            if (fieldValue !== undefined) {
+              const row = document.createElement('tr');
+              const keyCell = document.createElement('td');
+              const valueCell = document.createElement('td');
+              
+              keyCell.textContent = field.label;
+              // Format the timestamp if it's a date
+              if (field.key === 'timestamp') {
+                const date = new Date(fieldValue);
+                valueCell.textContent = date.toLocaleString();
+              } else {
+                valueCell.textContent = fieldValue;
+              }
+              
+              row.appendChild(keyCell);
+              row.appendChild(valueCell);
+              ticketDetailsBody.appendChild(row);
+            }
+          });
+        } else {
+          // Hide details, show error
+          ticketDetailsDiv.classList.add('hidden');
+          ticketErrorDiv.classList.remove('hidden');
+        }
+      }
+      
+      checkTicketBtn.addEventListener('click', performTicketLookup);
+      
+      // Allow Enter key to trigger lookup
+      ticketIdInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+          performTicketLookup();
+        }
+      });
+      
+      // Pre-fill ticket ID from URL parameter if present
+      const urlParams = new URLSearchParams(window.location.search);
+      const ticketIdParam = urlParams.get('ticketId');
+      if (ticketIdParam) {
+        ticketIdInput.value = ticketIdParam;
+        // Automatically perform lookup if ticket ID is in URL
+        performTicketLookup();
+      }
+      
+      // Populate recent tickets list
+      function populateRecentTickets() {
+        const recentTicketsList = document.getElementById('recent-tickets-list');
+        if (!recentTicketsList) return;
+        
+        // For demo purposes, we'll just get the last 3 tickets from the supportData
+        // In a real app, you might want to filter by user's phone number
+        const result = getAllTickets();
+        if (result.success && result.tickets.length > 0) {
+          // Clear the "No recent tickets" message
+          recentTicketsList.innerHTML = '';
+          
+          // Get the last 3 tickets (most recent)
+          const recentTickets = result.tickets.slice(-3).reverse();
+          
+          recentTickets.forEach(ticket => {
+            const ticketItem = document.createElement('div');
+            ticketItem.className = 'p-3 bg-gray-100 rounded-lg cursor-pointer hover:bg-gray-200';
+            ticketItem.innerHTML = `
+              <div class="flex justify-between items-center">
+                <span class="font-semibold">${ticket.id}</span>
+                <span class="badge badge-${ticket.status === 'Open' ? 'success' : 'warning'}">${ticket.status}</span>
+              </div>
+              <div class="text-sm text-gray-600 mt-1">${ticket.issueCategory}</div>
+              <div class="text-xs text-gray-500 mt-1">${new Date(ticket.timestamp).toLocaleDateString()}</div>
+            `;
+            
+            ticketItem.addEventListener('click', function() {
+              // Fill the ticket ID input and perform lookup
+              ticketIdInput.value = ticket.id;
+              performTicketLookup();
+            });
+            
+            recentTicketsList.appendChild(ticketItem);
+          });
+        }
+      }
+      
+      // Call populateRecentTickets when the page loads
+      populateRecentTickets();
+    });
+  </script>
+  <!-- Voice Recognition System -->
+  <script src="js/voiceRecognition.js"></script>
+</body>
+</html>

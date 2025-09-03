@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Test | NexTV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS and DaisyUI CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    body {
+      font-family: 'Exo 2', sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      overflow-x: hidden;
+    }
+    
+    .orbitron {
+      font-family: 'Orbitron', sans-serif;
+    }
+    
+    .futuristic-gradient {
+      background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    }
+
+    .futuristic-card {
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .futuristic-header {
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .text-gradient {
+      background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen futuristic-gradient">
+  <!-- 22nd Century Header -->
+  <header class="futuristic-header sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center">
+            <span class="text-white font-bold orbitron">NT</span>
+          </div>
+          <h1 class="text-2xl font-bold orbitron text-gradient">NEX<span class="text-gray-800">TV</span></h1>
+        </div>
+        
+        <nav class="hidden md:flex space-x-8">
+          <a href="index.html" class="font-medium hover:text-blue-600 transition-colors">Home</a>
+          <a href="support.html" class="font-medium hover:text-blue-600 transition-colors">Support</a>
+        </nav>
+        
+        <div class="flex items-center space-x-4">
+          <button class="btn btn-sm btn-outline">Sign In</button>
+          <button class="btn btn-sm btn-primary">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Support Section -->
+  <main class="container mx-auto px-4 py-8">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <h1 class="text-4xl md:text-5xl font-bold orbitron mb-4">Support <span class="text-gradient">Test</span></h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Testing the issue reporting functionality
+        </p>
+      </div>
+      
+      <div class="futuristic-card rounded-2xl p-6">
+        <h2 class="text-2xl font-bold orbitron mb-4">Report an Issue</h2>
+        <button id="report-issue-btn" class="btn btn-warning">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+          Report an Issue
+        </button>
+      </div>
+    </div>
+    
+    <!-- Issue Reporting Modal -->
+    <div id="issue-modal" class="modal hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+      <div class="modal-box max-w-3xl bg-white rounded-2xl p-6 relative">
+        <button class="btn btn-sm btn-circle absolute right-4 top-4" onclick="document.getElementById('issue-modal').classList.add('hidden')">✕</button>
+        <h3 class="font-bold text-2xl orbitron mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 inline mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+          Report an Issue
+        </h3>
+        
+        <form id="issue-form">
+          <div class="form-control">
+            <label class="label">
+              <span class="label-text font-bold">Test Field</span>
+            </label>
+            <input type="text" id="test-field" placeholder="Test input" class="input input-bordered" required>
+          </div>
+          
+          <div class="modal-action mt-6">
+            <button type="button" class="btn" onclick="document.getElementById('issue-modal').classList.add('hidden')">Cancel</button>
+            <button type="submit" class="btn btn-primary">Submit Report</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const reportIssueBtn = document.getElementById('report-issue-btn');
+      const issueForm = document.getElementById('issue-form');
+      
+      // Open issue reporting modal
+      reportIssueBtn.addEventListener('click', function() {
+        console.log('Report issue button clicked');
+        document.getElementById('issue-modal').classList.remove('hidden');
+      });
+      
+      // Handle issue form submission
+      issueForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        console.log('Form submitted');
+        // Close the issue modal
+        document.getElementById('issue-modal').classList.add('hidden');
+        // Show success message
+        alert('Issue reported successfully!');
+      });
+    });
+  </script>
+</body>
+</html>
