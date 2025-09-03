@@ -1,6 +1,6 @@
 # TV Support System Workflow
 
-![Workflow Diagram](tv-website/assets/worlflow%20diagram.png)
+![Workflow Diagram](assets/worlflow%20diagram.png)
 
 
 ## Current Process: Slow & High-Touch (Inefficient)
